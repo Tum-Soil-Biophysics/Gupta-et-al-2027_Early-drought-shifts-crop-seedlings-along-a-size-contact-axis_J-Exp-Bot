@@ -16,6 +16,7 @@ Twelve maize (*Zea mays*; six African and six European), three soybean (*Glycine
 |---|---|
 | `Data.xlsx` | Raw data, one row per mesocosm (one plant), harvested 14 days after sowing |
 | `code_JXB.py` | Analysis module: data loading, unit conversion, bulk-soil correction, linear mixed models, contrasts and compact letter displays |
+| `LICENSE`, `LICENSE-DATA` | Licenses: MIT for the code, CC BY 4.0 for the data and outputs |
 | `requirements.txt` | Python packages and the versions used for the paper |
 | `CITATION.cff` | Citation metadata for this repository |
 | `make_figures_tables.py` | Runs the analysis with `code_JXB.py` and writes all statistical figures and Supplementary Tables |
@@ -102,6 +103,10 @@ If you use these data or this code, please cite the article:
 Gupta S, Olanipon D, Hosseini B, Pausch J, Hafner BD, Derera J, Zarebanadkouki M. Early drought shifts crop seedlings along a size–contact axis shaped by soil texture and species-associated differences in carbon at the root–soil interface. *Journal of Experimental Botany* (submitted).
 
 Citation metadata for this repository are in `CITATION.cff`.
+
+## License
+
+The code (`code_JXB.py`, `make_figures_tables.py`) is released under the [MIT License](LICENSE). The data (`Data.xlsx`) and the generated figures, tables and statistics in `outputs/` are released under the [Creative Commons Attribution 4.0 International License](LICENSE-DATA) (CC BY 4.0). Please cite the article when you use either.
 
 ## Contact
 
