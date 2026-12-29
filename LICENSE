@@ -1,11 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Saniv Gupta, Damilola Olanipon, Bahareh Hosseini, Johanna Pausch,
-Benjamin D. Hafner, John Derera and Mohsen Zarebanadkouki
-
-This license applies to the source code in this repository (code_JXB.py and
-make_figures_tables.py). The data and the generated outputs are licensed
-separately under CC BY 4.0; see LICENSE-DATA.
+Copyright (c) 2026 Saniv Gupta, Damilola Olanipon, Bahareh Hosseini, Johanna Pausch, Benjamin D. Hafner, John Derera and Mohsen Zarebanadkouki
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
