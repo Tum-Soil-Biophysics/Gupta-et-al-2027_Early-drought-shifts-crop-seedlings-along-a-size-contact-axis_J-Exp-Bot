@@ -1,0 +1,25 @@
+﻿Trait,Species,Soil,Mean well watered,Mean drought,Change (%),Estimate (95% CI),P
+Excess rhizosheath N (mg plant⁻¹),Maize,Sandy loam,-0.080,-0.371,–,"-0.042 (-0.114, 0.029)",0.227
+Excess rhizosheath N (mg plant⁻¹),Maize,Silt loam,0.141,0.141,–,"0.007 (-0.068, 0.081)",0.849
+Excess rhizosheath N (mg plant⁻¹),Soybean,Sandy loam,-0.621,-0.063,–,"0.096 (-0.039, 0.232)",0.149
+Excess rhizosheath N (mg plant⁻¹),Soybean,Silt loam,1.26,1.88,–,"-0.014 (-0.180, 0.151)",0.854
+Excess rhizosheath N (mg plant⁻¹),Cowpea,Sandy loam,-0.354,-0.082,–,"0.024 (-0.118, 0.165)",0.724
+Excess rhizosheath N (mg plant⁻¹),Cowpea,Silt loam,0.474,1.27,–,"0.120 (-0.028, 0.268)",0.105
+Rhizosheath N content (mg g⁻¹),Maize,Sandy loam,0.807,0.797,-1,"-0.001 (-0.007, 0.006)",0.835
+Rhizosheath N content (mg g⁻¹),Maize,Silt loam,1.23,1.31,7,"0.006 (-0.001, 0.013)",0.096
+Rhizosheath N content (mg g⁻¹),Soybean,Sandy loam,0.750,0.816,9,"0.010 (-0.003, 0.022)",0.115
+Rhizosheath N content (mg g⁻¹),Soybean,Silt loam,1.38,1.44,4,"-0.000 (-0.015, 0.015)",0.990
+Rhizosheath N content (mg g⁻¹),Cowpea,Sandy loam,0.793,0.833,5,"0.003 (-0.010, 0.016)",0.665
+Rhizosheath N content (mg g⁻¹),Cowpea,Silt loam,1.27,1.38,9,"0.008 (-0.005, 0.022)",0.209
+Excess N per root length (mg m⁻¹),Maize,Sandy loam,-0.005,-0.071,–,"-0.030 (-0.695, 0.635)",0.924
+Excess N per root length (mg m⁻¹),Maize,Silt loam,0.042,0.472,–,"0.245 (-0.447, 0.937)",0.460
+Excess N per root length (mg m⁻¹),Soybean,Sandy loam,-0.162,-0.250,–,"-0.143 (-1.40, 1.12)",0.810
+Excess N per root length (mg m⁻¹),Soybean,Silt loam,1.24,13.1,–,"0.764 (-0.855, 2.38)",0.329
+Excess N per root length (mg m⁻¹),Cowpea,Sandy loam,0.471,1.57,–,"-0.329 (-1.64, 0.987)",0.601
+Excess N per root length (mg m⁻¹),Cowpea,Silt loam,1.37,4.22,–,"-0.252 (-1.72, 1.22)",0.719
+Rhizosheath C:N (g g⁻¹),Maize,Sandy loam,12.3,12.1,-2,"-0.250 (-1.11, 0.610)",0.544
+Rhizosheath C:N (g g⁻¹),Maize,Silt loam,11.5,11.5,-0,"-0.054 (-0.951, 0.843)",0.899
+Rhizosheath C:N (g g⁻¹),Soybean,Sandy loam,13.0,12.5,-3,"-0.453 (-2.08, 1.17)",0.560
+Rhizosheath C:N (g g⁻¹),Soybean,Silt loam,11.7,12.3,5,"0.577 (-1.41, 2.56)",0.543
+Rhizosheath C:N (g g⁻¹),Cowpea,Sandy loam,12.8,13.8,8,"0.997 (-0.707, 2.70)",0.230
+Rhizosheath C:N (g g⁻¹),Cowpea,Silt loam,12.5,12.6,0,"0.036 (-1.75, 1.82)",0.966

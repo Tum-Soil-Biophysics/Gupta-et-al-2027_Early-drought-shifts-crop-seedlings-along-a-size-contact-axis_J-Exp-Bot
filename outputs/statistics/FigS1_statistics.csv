@@ -1,0 +1,85 @@
+kind,trait,species,soil,treat,P,letter
+drought,Total Nitrogen,Maize,Sandy Loam,,0.22742339407393575,
+drought,Rhizosheath N,Maize,Sandy Loam,,0.8346491208453838,
+drought,TN/Length,Maize,Sandy Loam,,0.9243999307304382,
+drought,Rhizosheath C:N,Maize,Sandy Loam,,0.5436865851651673,
+drought,Total Nitrogen,Maize,Silt Loam,,0.8488280012323501,
+drought,Rhizosheath N,Maize,Silt Loam,,0.09589474898161558,
+drought,TN/Length,Maize,Silt Loam,,0.45985895467739135,
+drought,Rhizosheath C:N,Maize,Silt Loam,,0.8991192259737333,
+soil,Total Nitrogen,Maize,Sandy Loam,Optimum,0.06912036792611988,A
+soil,Total Nitrogen,Maize,Silt Loam,Optimum,0.06912036792611988,A
+soil,Rhizosheath N,Maize,Sandy Loam,Optimum,4.234636138056695e-11,A
+soil,Rhizosheath N,Maize,Silt Loam,Optimum,4.234636138056695e-11,B
+soil,TN/Length,Maize,Sandy Loam,Optimum,0.7960823106101971,A
+soil,TN/Length,Maize,Silt Loam,Optimum,0.7960823106101971,A
+soil,Rhizosheath C:N,Maize,Sandy Loam,Optimum,0.07864045696045648,A
+soil,Rhizosheath C:N,Maize,Silt Loam,Optimum,0.07864045696045648,A
+soil,Total Nitrogen,Maize,Sandy Loam,Severe Drought,0.007676447781443744,a
+soil,Total Nitrogen,Maize,Silt Loam,Severe Drought,0.007676447781443744,b
+soil,Rhizosheath N,Maize,Sandy Loam,Severe Drought,4.484836063506821e-11,a
+soil,Rhizosheath N,Maize,Silt Loam,Severe Drought,4.484836063506821e-11,b
+soil,TN/Length,Maize,Sandy Loam,Severe Drought,0.30879806346778843,a
+soil,TN/Length,Maize,Silt Loam,Severe Drought,0.30879806346778843,a
+soil,Rhizosheath C:N,Maize,Sandy Loam,Severe Drought,0.23997835099090556,a
+soil,Rhizosheath C:N,Maize,Silt Loam,Severe Drought,0.23997835099090556,a
+drought,Total Nitrogen,Soybean,Sandy Loam,,0.14929731649200487,
+drought,Rhizosheath N,Soybean,Sandy Loam,,0.11452241917546427,
+drought,TN/Length,Soybean,Sandy Loam,,0.81040935591317,
+drought,Rhizosheath C:N,Soybean,Sandy Loam,,0.5597189813443152,
+drought,Total Nitrogen,Soybean,Silt Loam,,0.8540609749612732,
+drought,Rhizosheath N,Soybean,Silt Loam,,0.9898615593877729,
+drought,TN/Length,Soybean,Silt Loam,,0.328714632052919,
+drought,Rhizosheath C:N,Soybean,Silt Loam,,0.5434949517684982,
+soil,Total Nitrogen,Soybean,Sandy Loam,Optimum,0.0008219056386901645,A
+soil,Total Nitrogen,Soybean,Silt Loam,Optimum,0.0008219056386901645,B
+soil,Rhizosheath N,Soybean,Sandy Loam,Optimum,2.436444271062729e-08,A
+soil,Rhizosheath N,Soybean,Silt Loam,Optimum,2.436444271062729e-08,B
+soil,TN/Length,Soybean,Sandy Loam,Optimum,0.2071379751596411,A
+soil,TN/Length,Soybean,Silt Loam,Optimum,0.2071379751596411,A
+soil,Rhizosheath C:N,Soybean,Sandy Loam,Optimum,0.18293998101531314,A
+soil,Rhizosheath C:N,Soybean,Silt Loam,Optimum,0.18293998101531314,A
+soil,Total Nitrogen,Soybean,Sandy Loam,Severe Drought,0.009392637177887323,a
+soil,Total Nitrogen,Soybean,Silt Loam,Severe Drought,0.009392637177887323,b
+soil,Rhizosheath N,Soybean,Sandy Loam,Severe Drought,4.3532640072354164e-08,a
+soil,Rhizosheath N,Soybean,Silt Loam,Severe Drought,4.3532640072354164e-08,b
+soil,TN/Length,Soybean,Sandy Loam,Severe Drought,0.011472622991603896,a
+soil,TN/Length,Soybean,Silt Loam,Severe Drought,0.011472622991603896,b
+soil,Rhizosheath C:N,Soybean,Sandy Loam,Severe Drought,0.7957766673181539,a
+soil,Rhizosheath C:N,Soybean,Silt Loam,Severe Drought,0.7957766673181539,a
+drought,Total Nitrogen,Cowpea,Sandy Loam,,0.7244635098184016,
+drought,Rhizosheath N,Cowpea,Sandy Loam,,0.6652570930836139,
+drought,TN/Length,Cowpea,Sandy Loam,,0.6006109267256283,
+drought,Rhizosheath C:N,Cowpea,Sandy Loam,,0.23005456280979064,
+drought,Total Nitrogen,Cowpea,Silt Loam,,0.10461354539478561,
+drought,Rhizosheath N,Cowpea,Silt Loam,,0.2087455055340306,
+drought,TN/Length,Cowpea,Silt Loam,,0.7190533118130282,
+drought,Rhizosheath C:N,Cowpea,Silt Loam,,0.9663620069160375,
+soil,Total Nitrogen,Cowpea,Sandy Loam,Optimum,0.10378879494327647,A
+soil,Total Nitrogen,Cowpea,Silt Loam,Optimum,0.10378879494327647,A
+soil,Rhizosheath N,Cowpea,Sandy Loam,Optimum,1.1716959062782552e-07,A
+soil,Rhizosheath N,Cowpea,Silt Loam,Optimum,1.1716959062782552e-07,B
+soil,TN/Length,Cowpea,Sandy Loam,Optimum,0.45588645182651427,A
+soil,TN/Length,Cowpea,Silt Loam,Optimum,0.45588645182651427,A
+soil,Rhizosheath C:N,Cowpea,Sandy Loam,Optimum,0.6825054688115938,A
+soil,Rhizosheath C:N,Cowpea,Silt Loam,Optimum,0.6825054688115938,A
+soil,Total Nitrogen,Cowpea,Sandy Loam,Severe Drought,0.009806972627008479,a
+soil,Total Nitrogen,Cowpea,Silt Loam,Severe Drought,0.009806972627008479,b
+soil,Rhizosheath N,Cowpea,Sandy Loam,Severe Drought,9.41497491225237e-08,a
+soil,Rhizosheath N,Cowpea,Silt Loam,Severe Drought,9.41497491225237e-08,b
+soil,TN/Length,Cowpea,Sandy Loam,Severe Drought,0.39246864508728363,a
+soil,TN/Length,Cowpea,Silt Loam,Severe Drought,0.39246864508728363,a
+soil,Rhizosheath C:N,Cowpea,Sandy Loam,Severe Drought,0.15116931950360718,a
+soil,Rhizosheath C:N,Cowpea,Silt Loam,Severe Drought,0.15116931950360718,a
+above_bulk,Rhizosheath N,Maize,Sandy Loam,Optimum,1.0,
+above_bulk,Rhizosheath N,Maize,Sandy Loam,Severe Drought,1.0,
+above_bulk,Rhizosheath N,Maize,Silt Loam,Optimum,1.0,
+above_bulk,Rhizosheath N,Maize,Silt Loam,Severe Drought,0.02888244626759337,
+above_bulk,Rhizosheath N,Soybean,Sandy Loam,Optimum,1.0,
+above_bulk,Rhizosheath N,Soybean,Sandy Loam,Severe Drought,1.0,
+above_bulk,Rhizosheath N,Soybean,Silt Loam,Optimum,0.08648020885330171,
+above_bulk,Rhizosheath N,Soybean,Silt Loam,Severe Drought,0.2149624732208668,
+above_bulk,Rhizosheath N,Cowpea,Sandy Loam,Optimum,1.0,
+above_bulk,Rhizosheath N,Cowpea,Sandy Loam,Severe Drought,1.0,
+above_bulk,Rhizosheath N,Cowpea,Silt Loam,Optimum,1.0,
+above_bulk,Rhizosheath N,Cowpea,Silt Loam,Severe Drought,0.1953695208677655,

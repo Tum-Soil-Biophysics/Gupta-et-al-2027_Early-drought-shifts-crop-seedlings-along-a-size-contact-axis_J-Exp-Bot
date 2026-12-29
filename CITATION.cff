@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the article and this repository."
+title: "Data and code for: Early drought shifts crop seedlings along a size–contact axis shaped by soil texture and species-associated differences in carbon at the root–soil interface"
+type: dataset
+authors:
+  - family-names: Gupta
+    given-names: Saniv
+    affiliation: "Technical University of Munich"
+  - family-names: Olanipon
+    given-names: Damilola
+  - family-names: Hosseini
+    given-names: Bahareh
+    affiliation: "Technical University of Munich"
+  - family-names: Pausch
+    given-names: Johanna
+    affiliation: "University of Bayreuth"
+  - family-names: Hafner
+    given-names: Benjamin D.
+    affiliation: "Technical University of Munich"
+  - family-names: Derera
+    given-names: John
+    affiliation: "International Institute of Tropical Agriculture"
+  - family-names: Zarebanadkouki
+    given-names: Mohsen
+    affiliation: "Technical University of Munich"
+keywords:
+  - drought
+  - rhizosheath
+  - root length
+  - soil texture
+  - maize
+  - soybean
+  - cowpea
+preferred-citation:
+  type: article
+  title: "Early drought shifts crop seedlings along a size–contact axis shaped by soil texture and species-associated differences in carbon at the root–soil interface"
+  journal: "Journal of Experimental Botany"
+  year: 2027
+  authors:
+    - family-names: Gupta
+      given-names: Saniv
+    - family-names: Olanipon
+      given-names: Damilola
+    - family-names: Hosseini
+      given-names: Bahareh
+    - family-names: Pausch
+      given-names: Johanna
+    - family-names: Hafner
+      given-names: Benjamin D.
+    - family-names: Derera
+      given-names: John
+    - family-names: Zarebanadkouki
+      given-names: Mohsen

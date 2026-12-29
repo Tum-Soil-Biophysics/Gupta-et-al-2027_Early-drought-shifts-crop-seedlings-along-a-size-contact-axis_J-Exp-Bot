@@ -1,0 +1,7 @@
+﻿Trait,Transformation,"Drought effect, legumes - maize (95% CI)",P (drought effect),"Under drought, legumes - maize (95% CI)",P (under drought)
+Root length (m),sqrt,"0.037 (-0.225, 0.298)",0.767,"-0.566 (-0.873, -0.259)",0.001
+Rhizosheath mass (g),yeojohnson,"0.625 (0.183, 1.07)",0.009,"0.571 (0.161, 0.981)",0.010
+Excess rhizosheath C (mg plant⁻¹),none,"14.1 (2.79, 25.5)",0.018,"20.0 (11.7, 28.4)",<0.001
+Rhizosheath C content (mg g⁻¹),log1p,"0.045 (-0.033, 0.123)",0.240,"0.109 (0.050, 0.167)",0.001
+RhizoM/L (g m⁻¹),yeojohnson,"0.160 (0.051, 0.270)",0.007,"0.367 (0.283, 0.451)",<0.001
+Excess C per root length (mg m⁻¹),boxcox,"0.076 (-0.031, 0.184)",0.150,"0.197 (0.121, 0.273)",<0.001

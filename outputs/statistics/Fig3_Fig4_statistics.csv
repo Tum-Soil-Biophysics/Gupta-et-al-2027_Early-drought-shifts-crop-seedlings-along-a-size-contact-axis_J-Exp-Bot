@@ -1,0 +1,121 @@
+kind,trait,species,soil,treat,P,letter
+drought,Total Root Length,Maize,Sandy Loam,,3.435189207863654e-05,
+drought,Rhizosheath Mass,Maize,Sandy Loam,,0.06553306853126431,
+drought,Total Carbon,Maize,Sandy Loam,,0.2564765107895263,
+drought,Rhizosheath C,Maize,Sandy Loam,,0.9816354005361007,
+drought,RhizoM/Length,Maize,Sandy Loam,,0.016968617119337028,
+drought,TC/Length,Maize,Sandy Loam,,0.9643031327342888,
+drought,Total Root Length,Maize,Silt Loam,,3.078966958444602e-05,
+drought,Rhizosheath Mass,Maize,Silt Loam,,2.6634554582008066e-05,
+drought,Total Carbon,Maize,Silt Loam,,0.46795818240727854,
+drought,Rhizosheath C,Maize,Silt Loam,,0.11894814035928118,
+drought,RhizoM/Length,Maize,Silt Loam,,0.8479994959519371,
+drought,TC/Length,Maize,Silt Loam,,0.32761376597381325,
+soil,Total Root Length,Maize,Sandy Loam,Optimum,6.369166505125188e-06,A
+soil,Total Root Length,Maize,Silt Loam,Optimum,6.369166505125188e-06,B
+soil,Rhizosheath Mass,Maize,Sandy Loam,Optimum,7.708514805043412e-06,A
+soil,Rhizosheath Mass,Maize,Silt Loam,Optimum,7.708514805043412e-06,B
+soil,Total Carbon,Maize,Sandy Loam,Optimum,0.14455761967040767,A
+soil,Total Carbon,Maize,Silt Loam,Optimum,0.14455761967040767,A
+soil,Rhizosheath C,Maize,Sandy Loam,Optimum,4.391272971176681e-09,A
+soil,Rhizosheath C,Maize,Silt Loam,Optimum,4.391272971176681e-09,B
+soil,RhizoM/Length,Maize,Sandy Loam,Optimum,0.8206647435717541,A
+soil,RhizoM/Length,Maize,Silt Loam,Optimum,0.8206647435717541,A
+soil,TC/Length,Maize,Sandy Loam,Optimum,0.10368924707897595,A
+soil,TC/Length,Maize,Silt Loam,Optimum,0.10368924707897595,A
+soil,Total Root Length,Maize,Sandy Loam,Severe Drought,1.2519571091252479e-05,a
+soil,Total Root Length,Maize,Silt Loam,Severe Drought,1.2519571091252479e-05,b
+soil,Rhizosheath Mass,Maize,Sandy Loam,Severe Drought,9.552429912561687e-08,a
+soil,Rhizosheath Mass,Maize,Silt Loam,Severe Drought,9.552429912561687e-08,b
+soil,Total Carbon,Maize,Sandy Loam,Severe Drought,0.10193377572313896,a
+soil,Total Carbon,Maize,Silt Loam,Severe Drought,0.10193377572313896,a
+soil,Rhizosheath C,Maize,Sandy Loam,Severe Drought,3.589976431121587e-09,a
+soil,Rhizosheath C,Maize,Silt Loam,Severe Drought,3.589976431121587e-09,b
+soil,RhizoM/Length,Maize,Sandy Loam,Severe Drought,0.009868802165802774,a
+soil,RhizoM/Length,Maize,Silt Loam,Severe Drought,0.009868802165802774,b
+soil,TC/Length,Maize,Sandy Loam,Severe Drought,0.02625674233264874,a
+soil,TC/Length,Maize,Silt Loam,Severe Drought,0.02625674233264874,b
+drought,Total Root Length,Soybean,Sandy Loam,,0.010563752133244255,
+drought,Rhizosheath Mass,Soybean,Sandy Loam,,0.852731391913122,
+drought,Total Carbon,Soybean,Sandy Loam,,0.5054979239016453,
+drought,Rhizosheath C,Soybean,Sandy Loam,,0.41086519343437117,
+drought,RhizoM/Length,Soybean,Sandy Loam,,0.018971977924864027,
+drought,TC/Length,Soybean,Sandy Loam,,0.6214294435132796,
+drought,Total Root Length,Soybean,Silt Loam,,0.022476571754894783,
+drought,Rhizosheath Mass,Soybean,Silt Loam,,0.8804715738902076,
+drought,Total Carbon,Soybean,Silt Loam,,0.08581070053416363,
+drought,Rhizosheath C,Soybean,Silt Loam,,0.3751846823227636,
+drought,RhizoM/Length,Soybean,Silt Loam,,0.011017516211484777,
+drought,TC/Length,Soybean,Silt Loam,,0.23430131188896364,
+soil,Total Root Length,Soybean,Sandy Loam,Optimum,0.00045028256286775006,A
+soil,Total Root Length,Soybean,Silt Loam,Optimum,0.00045028256286775006,B
+soil,Rhizosheath Mass,Soybean,Sandy Loam,Optimum,0.836832701040872,A
+soil,Rhizosheath Mass,Soybean,Silt Loam,Optimum,0.836832701040872,A
+soil,Total Carbon,Soybean,Sandy Loam,Optimum,0.019895091864044197,A
+soil,Total Carbon,Soybean,Silt Loam,Optimum,0.019895091864044197,B
+soil,Rhizosheath C,Soybean,Sandy Loam,Optimum,3.018433423271321e-06,A
+soil,Rhizosheath C,Soybean,Silt Loam,Optimum,3.018433423271321e-06,B
+soil,RhizoM/Length,Soybean,Sandy Loam,Optimum,0.0038474537650039324,A
+soil,RhizoM/Length,Soybean,Silt Loam,Optimum,0.0038474537650039324,B
+soil,TC/Length,Soybean,Sandy Loam,Optimum,0.041196885763484674,A
+soil,TC/Length,Soybean,Silt Loam,Optimum,0.041196885763484674,B
+soil,Total Root Length,Soybean,Sandy Loam,Severe Drought,0.00020584612213872194,a
+soil,Total Root Length,Soybean,Silt Loam,Severe Drought,0.00020584612213872194,b
+soil,Rhizosheath Mass,Soybean,Sandy Loam,Severe Drought,0.8491779541546111,a
+soil,Rhizosheath Mass,Soybean,Silt Loam,Severe Drought,0.8491779541546111,a
+soil,Total Carbon,Soybean,Sandy Loam,Severe Drought,0.0006919284650832209,a
+soil,Total Carbon,Soybean,Silt Loam,Severe Drought,0.0006919284650832209,b
+soil,Rhizosheath C,Soybean,Sandy Loam,Severe Drought,7.076047956205406e-07,a
+soil,Rhizosheath C,Soybean,Silt Loam,Severe Drought,7.076047956205406e-07,b
+soil,RhizoM/Length,Soybean,Sandy Loam,Severe Drought,0.00018605930414921563,a
+soil,RhizoM/Length,Soybean,Silt Loam,Severe Drought,0.00018605930414921563,b
+soil,TC/Length,Soybean,Sandy Loam,Severe Drought,0.000538095243459047,a
+soil,TC/Length,Soybean,Silt Loam,Severe Drought,0.000538095243459047,b
+drought,Total Root Length,Cowpea,Sandy Loam,,0.00040006780945725767,
+drought,Rhizosheath Mass,Cowpea,Sandy Loam,,0.5040606436244917,
+drought,Total Carbon,Cowpea,Sandy Loam,,0.355368980330852,
+drought,Rhizosheath C,Cowpea,Sandy Loam,,0.1284094870994538,
+drought,RhizoM/Length,Cowpea,Sandy Loam,,0.00218345263933099,
+drought,TC/Length,Cowpea,Sandy Loam,,0.11878933074371383,
+drought,Total Root Length,Cowpea,Silt Loam,,0.26425093107700737,
+drought,Rhizosheath Mass,Cowpea,Silt Loam,,0.7974284262678638,
+drought,Total Carbon,Cowpea,Silt Loam,,0.32631820167199965,
+drought,Rhizosheath C,Cowpea,Silt Loam,,0.215764671210882,
+drought,RhizoM/Length,Cowpea,Silt Loam,,0.24215170045699302,
+drought,TC/Length,Cowpea,Silt Loam,,0.05155894773565598,
+soil,Total Root Length,Cowpea,Sandy Loam,Optimum,0.0006717599834491407,A
+soil,Total Root Length,Cowpea,Silt Loam,Optimum,0.0006717599834491407,B
+soil,Rhizosheath Mass,Cowpea,Sandy Loam,Optimum,0.46856173093454845,A
+soil,Rhizosheath Mass,Cowpea,Silt Loam,Optimum,0.46856173093454845,A
+soil,Total Carbon,Cowpea,Sandy Loam,Optimum,0.03076618580543443,A
+soil,Total Carbon,Cowpea,Silt Loam,Optimum,0.03076618580543443,B
+soil,Rhizosheath C,Cowpea,Sandy Loam,Optimum,5.167711779813037e-06,A
+soil,Rhizosheath C,Cowpea,Silt Loam,Optimum,5.167711779813037e-06,B
+soil,RhizoM/Length,Cowpea,Sandy Loam,Optimum,0.0018804132264755513,A
+soil,RhizoM/Length,Cowpea,Silt Loam,Optimum,0.0018804132264755513,B
+soil,TC/Length,Cowpea,Sandy Loam,Optimum,0.022863544240507988,A
+soil,TC/Length,Cowpea,Silt Loam,Optimum,0.022863544240507988,B
+soil,Total Root Length,Cowpea,Sandy Loam,Severe Drought,0.21489783175999355,a
+soil,Total Root Length,Cowpea,Silt Loam,Severe Drought,0.21489783175999355,a
+soil,Rhizosheath Mass,Cowpea,Sandy Loam,Severe Drought,0.7485970391849234,a
+soil,Rhizosheath Mass,Cowpea,Silt Loam,Severe Drought,0.7485970391849234,a
+soil,Total Carbon,Cowpea,Sandy Loam,Severe Drought,0.03529640469233715,a
+soil,Total Carbon,Cowpea,Silt Loam,Severe Drought,0.03529640469233715,b
+soil,Rhizosheath C,Cowpea,Sandy Loam,Severe Drought,1.799059880633931e-05,a
+soil,Rhizosheath C,Cowpea,Silt Loam,Severe Drought,1.799059880633931e-05,b
+soil,RhizoM/Length,Cowpea,Sandy Loam,Severe Drought,0.1579024260668965,a
+soil,RhizoM/Length,Cowpea,Silt Loam,Severe Drought,0.1579024260668965,a
+soil,TC/Length,Cowpea,Sandy Loam,Severe Drought,0.006019711973907903,a
+soil,TC/Length,Cowpea,Silt Loam,Severe Drought,0.006019711973907903,b
+above_bulk,Rhizosheath C,Maize,Sandy Loam,Optimum,1.0,
+above_bulk,Rhizosheath C,Maize,Sandy Loam,Severe Drought,1.0,
+above_bulk,Rhizosheath C,Maize,Silt Loam,Optimum,1.3143243781781288e-10,
+above_bulk,Rhizosheath C,Maize,Silt Loam,Severe Drought,3.1543955359869203e-05,
+above_bulk,Rhizosheath C,Soybean,Sandy Loam,Optimum,1.0,
+above_bulk,Rhizosheath C,Soybean,Sandy Loam,Severe Drought,1.0,
+above_bulk,Rhizosheath C,Soybean,Silt Loam,Optimum,0.0037493673246052003,
+above_bulk,Rhizosheath C,Soybean,Silt Loam,Severe Drought,0.0627388219877637,
+above_bulk,Rhizosheath C,Cowpea,Sandy Loam,Optimum,1.0,
+above_bulk,Rhizosheath C,Cowpea,Sandy Loam,Severe Drought,0.24445740010229242,
+above_bulk,Rhizosheath C,Cowpea,Silt Loam,Optimum,0.0037493673246052003,
+above_bulk,Rhizosheath C,Cowpea,Silt Loam,Severe Drought,0.006985051898678734,

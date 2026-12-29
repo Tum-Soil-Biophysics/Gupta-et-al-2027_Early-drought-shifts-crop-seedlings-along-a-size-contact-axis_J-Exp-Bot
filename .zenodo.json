@@ -1,0 +1,50 @@
+{
+  "title": "Data and code for: Early drought shifts crop seedlings along a size–contact axis shaped by soil texture and species-associated differences in carbon at the root–soil interface",
+  "upload_type": "dataset",
+  "description": "Mesocosm-level data (root length, rhizosheath mass, rhizosheath C and N) for 12 maize, 3 soybean and 3 cowpea genotypes grown for 14 days in a silt loam and a sandy loam under well-watered and drought conditions, and the Python code that reproduces all statistical analyses (linear mixed models with genotype nested within species), Figs 3–5, Supplementary Fig. S1 and Supplementary Tables S1–S9 of Gupta et al., Journal of Experimental Botany.",
+  "creators": [
+    {
+      "name": "Gupta, Saniv",
+      "affiliation": "Technical University of Munich"
+    },
+    {
+      "name": "Olanipon, Damilola"
+    },
+    {
+      "name": "Hosseini, Bahareh",
+      "affiliation": "Technical University of Munich"
+    },
+    {
+      "name": "Pausch, Johanna",
+      "affiliation": "University of Bayreuth"
+    },
+    {
+      "name": "Hafner, Benjamin D.",
+      "affiliation": "Technical University of Munich"
+    },
+    {
+      "name": "Derera, John",
+      "affiliation": "International Institute of Tropical Agriculture"
+    },
+    {
+      "name": "Zarebanadkouki, Mohsen",
+      "affiliation": "Technical University of Munich"
+    }
+  ],
+  "keywords": [
+    "drought",
+    "rhizosheath",
+    "root length",
+    "root–soil contact",
+    "soil texture",
+    "rhizosheath carbon",
+    "maize",
+    "soybean",
+    "cowpea"
+  ],
+  "communities": [
+    {
+      "identifier": "tum-sbe"
+    }
+  ]
+}

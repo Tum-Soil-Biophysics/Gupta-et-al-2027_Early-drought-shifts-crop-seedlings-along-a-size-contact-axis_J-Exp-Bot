@@ -1,0 +1,5 @@
+﻿Effect,Root length (m),Rhizosheath mass (g),Excess rhizosheath C (mg plant⁻¹),Rhizosheath C content (mg g⁻¹),RhizoM/L (g m⁻¹),Excess C per root length (mg m⁻¹)
+n (drought),188,171,159,159,165,158
+Soil,<0.001 (0.74),0.001 (0.55),<0.001 (0.64),<0.001 (0.94),0.008 (0.40),<0.001 (0.72)
+Species,0.005 (0.53),0.031 (0.39),<0.001 (0.66),0.004 (0.54),<0.001 (0.86),<0.001 (0.73)
+Soil x Species,0.082 (0.30),<0.001 (0.72),0.028 (0.40),0.369 (0.13),<0.001 (0.72),0.029 (0.40)

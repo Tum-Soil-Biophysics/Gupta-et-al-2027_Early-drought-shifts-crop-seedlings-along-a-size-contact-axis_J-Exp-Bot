@@ -1,0 +1,16 @@
+﻿Species,Soil,Water regime,Mesocosms,Root length,Rhizosheath mass,RhizoM/L,C and N,Excess C and N per root length
+Maize,Sandy loam,Well watered,71,69,66,66,65,65
+Maize,Sandy loam,Drought,69,62,55,55,55,55
+Maize,Silt loam,Well watered,71,70,64,64,63,63
+Maize,Silt loam,Drought,63,60,48,48,48,48
+Soybean,Sandy loam,Well watered,18,18,18,18,18,18
+Soybean,Sandy loam,Drought,18,18,17,17,15,15
+Soybean,Silt loam,Well watered,18,12,14,9,9,8
+Soybean,Silt loam,Drought,18,17,18,17,14,13
+Cowpea,Sandy loam,Well watered,18,18,18,18,15,15
+Cowpea,Sandy loam,Drought,18,17,16,15,15,15
+Cowpea,Silt loam,Well watered,18,13,17,12,16,12
+Cowpea,Silt loam,Drought,18,14,17,13,12,12
+All species,Both soils,Well watered,214,200,197,187,186,181
+All species,Both soils,Drought,204,188,171,165,159,158
+All species,Both soils,Total,418,388,368,352,345,339

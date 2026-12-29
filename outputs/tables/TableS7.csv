@@ -1,0 +1,37 @@
+﻿Trait,Species,Water regime,Mean sandy loam,Mean silt loam,Change (%),Estimate (95% CI),P
+Root length (m),Maize,Well watered,6.74,3.56,-47,"-0.660 (-0.863, -0.457)",<0.001
+Root length (m),Maize,Drought,3.86,1.74,-55,"-0.668 (-0.885, -0.450)",<0.001
+Root length (m),Soybean,Well watered,4.78,1.49,-69,"-0.945 (-1.39, -0.500)",<0.001
+Root length (m),Soybean,Drought,2.82,0.435,-85,"-0.936 (-1.34, -0.532)",<0.001
+Root length (m),Cowpea,Well watered,4.11,1.09,-73,"-0.881 (-1.32, -0.446)",<0.001
+Root length (m),Cowpea,Drought,1.22,0.705,-42,"-0.262 (-0.696, 0.171)",0.215
+Rhizosheath mass (g),Maize,Well watered,11.0,6.04,-45,"-1.20 (-1.57, -0.824)",<0.001
+Rhizosheath mass (g),Maize,Drought,9.41,3.23,-66,"-1.96 (-2.38, -1.54)",<0.001
+Rhizosheath mass (g),Soybean,Well watered,7.74,7.65,-1,"-0.074 (-0.831, 0.683)",0.837
+Rhizosheath mass (g),Soybean,Drought,7.62,7.20,-5,"-0.065 (-0.788, 0.657)",0.849
+Rhizosheath mass (g),Cowpea,Well watered,8.46,7.24,-14,"-0.251 (-0.973, 0.471)",0.469
+Rhizosheath mass (g),Cowpea,Drought,7.27,6.87,-6,"-0.113 (-0.855, 0.629)",0.749
+Excess rhizosheath C (mg plant⁻¹),Maize,Well watered,0.805,7.02,–,"6.35 (-2.46, 15.2)",0.145
+Excess rhizosheath C (mg plant⁻¹),Maize,Drought,-4.46,3.98,–,"8.06 (-1.82, 17.9)",0.102
+Excess rhizosheath C (mg plant⁻¹),Soybean,Well watered,-3.70,21.1,–,"24.8 (4.55, 45.0)",0.020
+Excess rhizosheath C (mg plant⁻¹),Soybean,Drought,1.73,39.1,–,"37.3 (18.8, 55.8)",<0.001
+Excess rhizosheath C (mg plant⁻¹),Cowpea,Well watered,1.05,21.2,–,"20.0 (2.14, 37.9)",0.031
+Excess rhizosheath C (mg plant⁻¹),Cowpea,Drought,9.01,30.2,–,"20.9 (1.66, 40.2)",0.035
+Rhizosheath C content (mg g⁻¹),Maize,Well watered,9.90,14.1,42,"0.353 (0.293, 0.412)",<0.001
+Rhizosheath C content (mg g⁻¹),Maize,Drought,9.62,15.0,56,"0.403 (0.336, 0.470)",<0.001
+Rhizosheath C content (mg g⁻¹),Soybean,Well watered,9.68,16.1,66,"0.478 (0.341, 0.615)",<0.001
+Rhizosheath C content (mg g⁻¹),Soybean,Drought,10.2,18.0,76,"0.493 (0.368, 0.618)",<0.001
+Rhizosheath C content (mg g⁻¹),Cowpea,Well watered,10.2,15.7,54,"0.401 (0.280, 0.522)",<0.001
+Rhizosheath C content (mg g⁻¹),Cowpea,Drought,11.4,17.3,52,"0.386 (0.256, 0.517)",<0.001
+RhizoM/L (g m⁻¹),Maize,Well watered,2.40,2.12,-12,"-0.008 (-0.087, 0.070)",0.821
+RhizoM/L (g m⁻¹),Maize,Drought,2.96,2.82,-5,"-0.124 (-0.213, -0.035)",0.010
+RhizoM/L (g m⁻¹),Soybean,Well watered,2.66,8.63,225,"0.293 (0.111, 0.475)",0.004
+RhizoM/L (g m⁻¹),Soybean,Drought,8.60,39.4,358,"0.357 (0.205, 0.510)",<0.001
+RhizoM/L (g m⁻¹),Cowpea,Well watered,4.18,9.99,139,"0.296 (0.130, 0.462)",0.002
+RhizoM/L (g m⁻¹),Cowpea,Drought,11.4,25.0,119,"0.118 (-0.052, 0.287)",0.158
+Excess C per root length (mg m⁻¹),Maize,Well watered,-0.122,2.31,–,"0.065 (-0.015, 0.145)",0.104
+Excess C per root length (mg m⁻¹),Maize,Drought,-0.580,6.42,–,"0.104 (0.014, 0.194)",0.026
+Excess C per root length (mg m⁻¹),Soybean,Well watered,2.06,17.7,–,"0.201 (0.009, 0.393)",0.041
+Excess C per root length (mg m⁻¹),Soybean,Drought,0.107,260,–,"0.356 (0.185, 0.527)",<0.001
+Excess C per root length (mg m⁻¹),Cowpea,Well watered,9.89,27.7,–,"0.208 (0.034, 0.383)",0.023
+Excess C per root length (mg m⁻¹),Cowpea,Drought,36.1,94.3,–,"0.264 (0.089, 0.438)",0.006
